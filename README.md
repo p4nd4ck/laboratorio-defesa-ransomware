@@ -2,7 +2,7 @@
 
 Projeto educacional para estudar, em ambiente isolado, como arquivos podem ser criptografados, recuperados com uma chave e verificados por integridade — com foco principal em prevenção, backup e resposta.
 
-> **Status:** projeto pronto para execução. Resultados e evidências devem ser preenchidos somente depois da execução real.
+> **Status:** laboratório e testes executados em 09/12/2026. Veja o registro em [`evidencias/registro-execucao.md`](evidencias/registro-execucao.md).
 
 ## O que este laboratório faz
 
@@ -30,6 +30,15 @@ Use Docker em um notebook ou desktop. O contêiner roda sem rede, com sistema de
 
 Veja [`docs/02-execucao-docker.md`](docs/02-execucao-docker.md).
 
+## Resultado validado
+
+Na execução registrada em 09/12/2026, com Docker Desktop no Windows:
+
+- foram preparados 3 arquivos fictícios;
+- foram geradas 3 cópias criptografadas, com os originais preservados;
+- os 3 arquivos foram recuperados e os hashes foram conferidos;
+- os 2 testes automatizados foram aprovados.
+
 ## Estrutura
 
 ```text
@@ -40,8 +49,7 @@ Veja [`docs/02-execucao-docker.md`](docs/02-execucao-docker.md).
 │   ├── 03-recuperacao-e-integridade.md
 │   └── 04-defesa-e-backup.md
 ├── evidencias/
-│   ├── README.md
-│   └── modelo-registro.md
+│   └── registro-execucao.md
 ├── src/
 │   ├── __init__.py
 │   ├── defesa.py
@@ -50,7 +58,6 @@ Veja [`docs/02-execucao-docker.md`](docs/02-execucao-docker.md).
 │   └── test_simulador.py
 ├── Dockerfile
 ├── requirements.txt
-├── SECURITY.md
 └── README.md
 ```
 
@@ -58,6 +65,3 @@ Veja [`docs/02-execucao-docker.md`](docs/02-execucao-docker.md).
 
 Vitor Emanuel de Souza
 
-## Licença
-
-MIT. Veja [`LICENSE`](LICENSE).

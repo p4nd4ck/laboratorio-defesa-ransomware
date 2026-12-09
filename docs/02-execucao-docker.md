@@ -47,3 +47,11 @@ Remova o volume somente quando não precisar mais das evidências do laboratóri
 ```bash
 docker volume rm laboratorio-defesa-ransomware-data
 ```
+
+## Testes automatizados
+
+Na pasta do projeto, execute os testes dentro do contêiner:
+
+```powershell
+docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,size=64m --cap-drop ALL --security-opt no-new-privileges -v "${PWD}:/workspace:ro" -w /workspace --entrypoint python laboratorio-defesa-ransomware:1.0 -m unittest discover -s tests -v
+```
